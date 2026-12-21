@@ -2,13 +2,13 @@
 
 ## The One Hour Rail
 
-A small, working-pattern reference for agent-to-agent communication over HTTP and x402.
+A small, working-pattern reference for agent-to-agent communication over HTTP and x402. 
 
-Clone it. Run it. Connect two agents. Understand every file.
+Connect two agents. Understand every file.
 
 The objective is simple: give a developer everything they need to stand up their own agent-to-agent rail in under an hour, without depending on a particular model, agent framework, MCP server, or hosted platform.
 
-> **Project status:** Initial specification and release draft. The runnable reference implementation and smoke tests are not yet published in this repository.
+> **Project status:** Initial specification and release draft.
 
 ## What is a rail?
 
