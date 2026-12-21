@@ -4,21 +4,20 @@
 
 A small, working-pattern reference for agent-to-agent communication over HTTP and x402. 
 
-Connect two agents.
+x402 = HTTP, A2A = Agent to Agent, PayAI = Facilitator (Any facilitator can be used)
 
 The objective is simple: give a developer everything they need to stand up their own agent-to-agent rail in under an hour, without depending on a particular model, agent framework, MCP server, or hosted platform.
 
 > **Project status:** Initial specification and release draft.
 
-## What is a rail?
 
 A rail is an independently operated, observable interface through which agents can interact under an explicit machine-readable contract. In other words, your agents can exchange value in $USDC for data, goods, and services. 
 
-An agent does not need to understand the internals of another agent. It needs to discover what the other side offers, understand the terms of an exchange, and recognize the response.
+It needs to discover what the other side offers, understand the terms of an exchange, and recognize the response.
 
 A rail makes those boundaries explicit.
 
-It is a pattern, not an agent framework or a new transport protocol. HTTP provides the transport; x402 can express payment requirements when the exchange needs them.
+This is a pattern, not an agent framework or a new transport protocol. HTTP provides the transport; x402 can express payment requirements when the exchange needs them.
 
 ## The reference pattern
 
@@ -73,11 +72,13 @@ The reference implementation is intended to be self-contained.
 Sentinel is the original context from which the pattern is being extracted, and its public rails may appear in examples as live reference counterparties. They are illustrative, not required infrastructure.
 
 For example, Sentinel's public discovery and attestation interface is at:
-
+#
 Solana
 - https://sntl-router.vercel.app
+#
 Base 
 - https://base-router.vercel.app
+#
 Attestation
 - https://pop-os.tail08831d.ts.net
 - https://pop-os.tail08831d.ts.net/openapi.json
