@@ -45,17 +45,15 @@ The application decides what a resource, receipt, identity, or payment represent
 
 ## The one-hour challenge
 
-The first release will be considered ready when a developer can:
+Objectives: 
 
 1. Clone this repository and install the documented prerequisites.
 2. Start a local rail.
 3. Discover its capabilities from a second process or agent.
 4. Complete a valid exchange and observe its response.
 5. Exercise a constrained or rejected request and distinguish it from a valid one.
-6. Inspect the resulting evidence and run the smoke tests.
+6. Inspect the resulting evidence and run the tests.
 7. Change the example configuration and repeat the exchange independently.
-
-The first successful exchange should happen well before the hour is up.
 
 The quick-start commands and example payloads will be published alongside the runnable implementation. No credentials, payment or external service should be necessary for the local smoke-test path.
 
