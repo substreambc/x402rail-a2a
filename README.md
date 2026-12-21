@@ -89,11 +89,6 @@ Attestation
 
 The local tests will exercise discovery, a successful exchange, input rejection, configured limits, and failure behavior.
 
-Where x402 is enabled, the tests should distinguish a payment requirement from a successful paid exchange, without sending real funds in the default test path.
-
-An independent monitor — such as the pattern used by Sentinel Monitor — can check an exposed rail from the outside, record responses and latency, and detect deviations from its published contract.
-
-A rail should be judged by what it does, not what its README claims.
 
 ## Contributing
 
