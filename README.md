@@ -94,7 +94,7 @@ The local tests will exercise discovery, a successful exchange, input rejection,
 
 The goal is to make this pattern useful beyond its original implementation.
 
-If you run a rail, adapt it to a different application, find an assumption that does not hold, or discover an interoperability failure, we would like to hear about it.
+
 
 Useful contributions include:
 
@@ -103,12 +103,5 @@ Useful contributions include:
 - Independent implementations and cross-implementation test results.
 - Simplifications that make the pattern easier to understand and deploy.
 
-No framework adoption or affiliation is expected.
+No framework adoption required 
 
-## License
-
-An open-source license will be selected and added before the implementation is released.
-
----
-
-**One hour. Two independent agents. One working rail.**
