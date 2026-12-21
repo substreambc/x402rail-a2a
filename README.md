@@ -55,7 +55,7 @@ Objectives:
 6. Inspect the resulting evidence and run the tests.
 7. Change the example configuration and repeat the exchange independently.
 
-The quick-start commands and example payloads will be published alongside the runnable implementation. No credentials, payment or external service should be necessary for the local smoke-test path.
+The quick-start commands and example payloads will be published alongside the runnable implementation. No credentials, payment or external service should be necessary for the local test path.
 
 ## Architectural constraints
 
@@ -86,7 +86,7 @@ You should be able to remove every Sentinel reference from the repository and st
 
 ## Test the contract, not the brand
 
-The local smoke tests will exercise discovery, a successful exchange, input rejection, configured limits, and failure behavior.
+The local tests will exercise discovery, a successful exchange, input rejection, configured limits, and failure behavior.
 
 Where x402 is enabled, the tests should distinguish a payment requirement from a successful paid exchange, without sending real funds in the default test path.
 
