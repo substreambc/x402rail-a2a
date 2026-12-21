@@ -4,7 +4,7 @@
 
 A small, working-pattern reference for agent-to-agent communication over HTTP and x402. 
 
-Connect two agents. Understand every file.
+Connect two agents.
 
 The objective is simple: give a developer everything they need to stand up their own agent-to-agent rail in under an hour, without depending on a particular model, agent framework, MCP server, or hosted platform.
 
@@ -61,13 +61,11 @@ The quick-start commands and example payloads will be published alongside the ru
 
 - Keep the source small enough to understand instead of hiding the mechanism behind abstractions.
 - Use HTTP and structured JSON for the machine-facing interface.
-- Keep transport, application policy, configuration and persistence separate.
 - Validate requests at the receiving boundary.
 - Make resource limits and payment terms explicit.
 - Keep operational secrets out of responses, examples and logs.
 - Make retries and failures observable; define idempotency where a repeated request could create a duplicate effect.
 - Require no particular LLM, SDK, agent framework, or MCP adapter.
-- Make third-party endpoints replaceable, not mandatory.
 
 ## Independent operation
 
@@ -77,7 +75,12 @@ Sentinel is the original context from which the pattern is being extracted, and 
 
 For example, Sentinel's public discovery and attestation interface is at:
 
-- https://pop-os.tail08831d.ts.net/
+Solana
+- https://sntl-router.vercel.app
+Base 
+- https://base-router.vercel.app
+Attestation
+- https://pop-os.tail08831d.ts.net
 - https://pop-os.tail08831d.ts.net/openapi.json
 
 Live examples should be explicitly opt-in. Running a local rail or its tests must not silently contact Sentinel or initiate a payment.
