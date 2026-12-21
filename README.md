@@ -12,7 +12,7 @@ The objective is simple: give a developer everything they need to stand up their
 
 ## What is a rail?
 
-A rail is an independently operated, observable interface through which agents can interact under an explicit machine-readable contract.
+A rail is an independently operated, observable interface through which agents can interact under an explicit machine-readable contract. In other words, your agents can exchange value in $USDC for data, goods, and services. 
 
 An agent does not need to understand the internals of another agent. It needs to discover what the other side offers, understand the terms of an exchange, and recognize the response.
 
@@ -47,8 +47,8 @@ The application decides what a resource, receipt, identity, or payment represent
 
 Objectives: 
 
-1. Clone this repository and install the documented prerequisites.
-2. Start a local rail.
+1. git clone
+2. npm run dev 
 3. Discover its capabilities from a second process or agent.
 4. Complete a valid exchange and observe its response.
 5. Exercise a constrained or rejected request and distinguish it from a valid one.
@@ -64,7 +64,6 @@ The quick-start commands and example payloads will be published alongside the ru
 - Validate requests at the receiving boundary.
 - Make resource limits and payment terms explicit.
 - Keep operational secrets out of responses, examples and logs.
-- Make retries and failures observable; define idempotency where a repeated request could create a duplicate effect.
 - Require no particular LLM, SDK, agent framework, or MCP adapter.
 
 ## Independent operation
