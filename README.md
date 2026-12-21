@@ -85,11 +85,7 @@ Attestation
 - https://pop-os.tail08831d.ts.net
 - https://pop-os.tail08831d.ts.net/openapi.json
 
-Live examples should be explicitly opt-in. Running a local rail or its tests must not silently contact Sentinel or initiate a payment.
 
-You should be able to remove every Sentinel reference from the repository and still have a working rail.
-
-## Test the contract, not the brand
 
 The local tests will exercise discovery, a successful exchange, input rejection, configured limits, and failure behavior.
 
